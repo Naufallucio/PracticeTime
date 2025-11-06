@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fluxion — My Watchlist</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <style>
+        .progress-bar {
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 10px;
+            height: 6px;
+            margin: 10px 0;
+            overflow: hidden;
+        }
+        .progress-fill {
+            background: #00ff88;
+            height: 100%;
+            border-radius: 10px;
+            transition: width 0.3s ease;
+        }
+        .watchlist-stats {
+            background: linear-gradient(135deg, rgba(0, 255, 136, 0.1) 0%, rgba(0, 255, 136, 0.05) 100%);
+            border: 1px solid rgba(0, 255, 136, 0.2);
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 30px;
+            overflow: hidden;
+        }
+        .stat-item {
+            width: 23%;
+            float: left;
+            text-align: center;
+            margin-right: 2%;
+        }
+        .stat-item:last-child {
+            margin-right: 0;
+        }
+        .stat-number {
+            color: #00ff88;
+            font-size: 20px;
+            font-weight: 700;
+            display: block;
+        }
+        .stat-label {
+            color: #b0b0b0;
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body class="page">
+    <div class="watchlist-header">
+        
+    </div>
+    <div class="hero-banner">
+        <h1><i class="fas fa-list"></i> My Watchlist</h1>
+        <p>Your personalized collection of movies and shows to watch</p>
+    </div>
+
+    <div class="watchlist-stats">
+        <div class="stat-item">
+            <span class="stat-number">24</span>
+            <span class="stat-label">In Progress</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-number">156</span>
+            <span class="stat-label">Completed</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-number">89</span>
+            <span class="stat-label">To Watch</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-number">12</span>
+            <span class="stat-label">Favorites</span>
+        </div>
+    </div>
+
+    <div class="content-section">
+        <h2><i class="fas fa-play-circle"></i> Currently Watching</h2>
+        <div class="movie-grid">
+        <div class="movie-card">
+            <div class="movie-poster">
+                <img src="assets/img/la-la-land.jpg" alt="La La Land">
+            </div>
+            <div class="movie-info">
+                <h3 class="movie-title">La La Land</h3>
+                <p class="movie-year">2016</p>
+                <p class="movie-rating"><i class="fas fa-star"></i> 8.0/10</p>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width: 45%;"></div>
+                </div>
+                <span class="genre-badge">Musical</span>
+                <span class="genre-badge">Romance</span>
+                <br>
+                <a href="watch-la-la-land.html" target="content" class="watch-button"><i class="fas fa-play"></i> Continue</a>
+            </div>
+        </div>
+            
+            <div class="movie-card">
+                <div class="movie-poster">
+                    <img src="assets/img/stranger-things.jpg" alt="Stranger Things">
+                </div>
+                <div class="movie-info">
+                    <h3 class="movie-title">Stranger Things</h3>
+                    <p class="movie-year">2016-Present</p>
+                    <p class="movie-rating"><i class="fas fa-star"></i> 8.7/10</p>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 40%;"></div>
+                    </div>
+                    <span class="genre-badge">Sci-Fi</span>
+                    <span class="genre-badge">Horror</span>
+                    <br>
+                    <a href="watch-stranger-things.html" target="content" class="watch-button"><i class="fas fa-play"></i> Continue</a>
+                </div>
+            </div>
+            
+            <div class="movie-card">
+                <div class="movie-poster">
+                    <img src="assets/img/whiplash.png" alt="Whiplash">
+                </div>
+                <div class="movie-info">
+                    <h3 class="movie-title">Whiplash</h3>
+                    <p class="movie-year">2014</p>
+                    <p class="movie-rating"><i class="fas fa-star"></i> 8.5/10</p>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 30%;"></div>
+                    </div>
+                    <span class="genre-badge">Drama</span>
+                    <span class="genre-badge">Music</span>
+                    <br>
+                    <a href="watch-whiplash.html" target="content" class="watch-button"><i class="fas fa-play"></i> Continue</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="content-section">
+        <h2><i class="fas fa-tasks"></i> Watchlist Planning</h2>
+        <div style="overflow: hidden;">
+            <div style="width: 48%; float: left; margin-right: 4%;">
+                <h3 style="color: #00ff88; font-size: 18px; margin-bottom: 15px;"><i class="fas fa-list-ol"></i> Priority Queue</h3>
+                <ol>
+                    <li><i class="fas fa-play" style="color: #00ff88; margin-right: 8px;"></i>Finish La La Land</li>
+                    <li><i class="fas fa-play" style="color: #00ff88; margin-right: 8px;"></i>Watch Meet Joe Black</li>
+                    <li><i class="fas fa-play" style="color: #00ff88; margin-right: 8px;"></i>Start Sherlock Holmes</li>
+                    <li><i class="fas fa-play" style="color: #00ff88; margin-right: 8px;"></i>Watch The Notebook</li>
+                </ol>
+            </div>
+            <div style="width: 48%; float: left;">
+                <h3 style="color: #00ff88; font-size: 18px; margin-bottom: 15px;"><i class="fas fa-calendar-week"></i> Weekend Plans</h3>
+                <ul>
+                    <li><i class="fas fa-users" style="color: #00ff88; margin-right: 8px;"></i>Movie night with friends</li>
+                    <li><i class="fas fa-bolt" style="color: #00ff88; margin-right: 8px;"></i>Binge Money Heist</li>
+                    <li><i class="fas fa-star" style="color: #00ff88; margin-right: 8px;"></i>Watch Interstellar</li>
+                    <li><i class="fas fa-sort" style="color: #00ff88; margin-right: 8px;"></i>Organize watchlist</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="content-section">
+        <h2><i class="fas fa-clock"></i> Recently Added</h2>
+        <div class="movie-grid">
+            <div class="movie-card">
+                <div class="movie-poster">
+                    <img src="assets/img/meet-joe-black.jpg" alt="Meet Joe Black">
+                </div>
+                <div class="movie-info">
+                    <h3 class="movie-title">Meet Joe Black</h3>
+                    <p class="movie-year">1998</p>
+                    <p class="movie-rating"><i class="fas fa-star"></i> 7.2/10</p>
+                    <span class="genre-badge">Drama</span>
+                    <span class="genre-badge">Romance</span>
+                    <br>
+                    <a href="watch-meet-joe-black.html" target="content" class="watch-button"><i class="fas fa-play"></i> Watch Now</a>
+                </div>
+            </div>
+            
+            <div class="movie-card">
+                <div class="movie-poster">
+                    <img src="assets/img/the-notebook.jpeg" alt="The Notebook">
+                </div>
+                <div class="movie-info">
+                    <h3 class="movie-title">The Notebook</h3>
+                    <p class="movie-year">2004</p>
+                    <p class="movie-rating"><i class="fas fa-star"></i> 7.8/10</p>
+                    <span class="genre-badge">Romance</span>
+                    <span class="genre-badge">Drama</span>
+                    <br>
+                    <a href="watch-the-notebook.html" target="content" class="watch-button"><i class="fas fa-play"></i> Watch Now</a>
+                </div>
+            </div>
+            
+            <div class="movie-card">
+                <div class="movie-poster">
+                    <img src="assets/img/the-suit.jpg" alt="The Suits">
+                </div>
+                <div class="movie-info">
+                    <h3 class="movie-title">The Suits</h3>
+                    <p class="movie-year">2011-2019</p>
+                    <p class="movie-rating"><i class="fas fa-star"></i> 8.5/10</p>
+                    <span class="genre-badge">Drama</span>
+                    <span class="genre-badge">Comedy</span>
+                    <br>
+                    <a href="watch-the-suits.html" target="content" class="watch-button"><i class="fas fa-play"></i> Watch Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div style="text-align: center; margin-top: 40px;">
+        <a href="movies.html" target="content" class="btn-primary"><i class="fas fa-film"></i> Browse Movies</a>
+        <a href="series.html" target="content" class="btn-primary"><i class="fas fa-tv"></i> Browse Series</a>
+        <a href="home.html" target="content" class="btn-secondary"><i class="fas fa-home"></i> Back to Home</a>
+    </div>
+</body>
+</html>
